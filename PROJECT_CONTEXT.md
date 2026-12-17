@@ -18,3 +18,11 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 ## 研究索引
 - [C01 源码与依赖研究](doc/classic/C01-source-study.md)
 - [C01 缺陷与升级验收矩阵](doc/classic/C01-upgrade-validation.md)
+
+
+## 2026-12-16 C01-F01 更新（优先于前述状态）
+维护者已接受 C01 限定静态成果，恢复基线 b271c43d505b42be580be351969cd53be421e295 / 87f34e7292ab74593d9a7c68c680566961ae9e68。C01-F01 本轮研究归档，状态 DRAFT / LIMITED_STATIC_RESEARCH / REVIEW_PENDING，不等于 C01 退出或 C02 授权。原始 beta 761db1844d2ff6ea14cadc01a813966f9e857542 不变。X01-X28 全部三方文本/Blob 对照，根模块7项映射，API/SQLite/节点契约和11个历史补丁补证；22项V01-V22全部NOT_RUN。工作机系统盘100%，仅远端只读研究，不清盘。研究归档跳过CI；不构建、不部署、不发布。公开文档仅记录防御性兼容性摘要，不公开具体可利用缺陷细节。下一步由维护者审查未闭合项，不自动启动C02。
+
+- [C01-F01 定制差异矩阵](doc/classic/C01-F01-gost-delta.md)
+- [C01-F01 业务兼容契约](doc/classic/C01-F01-contracts.md)
+- [C01-F01 历史缺陷与退出门禁](doc/classic/C01-F01-history-gates.md)
