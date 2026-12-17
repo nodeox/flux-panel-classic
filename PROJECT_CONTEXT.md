@@ -85,3 +85,7 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 
 ## 2026-12-17 C02-P02-F01 原版日志阻塞最小修复方案（当前状态优先）
 维护者接受P02阻塞成果，批准F01仅静态方案研究；父归档 7ddb41e1410ccd42057235e72a7e1f4c57afb288 / fa8de80270eac2bb48aae398551e1390ce4811ed。F01 DRAFT / MINIMAL_FIX_PLAN / REVIEW_PENDING / EXECUTION_NOT_AUTHORIZED；P02仍BLOCKED / F-BASE。原版main.go固定Blob 2d0800c5f52c1455091d4c23130d395e4016092c，两机只读核对112/117及Go1.23.4 fmt语义，建议仅两处Println改Printf，117补换行。假设候选仅内存计算，未写入源码；具体实施、独立A-F01候选测试及构建须另行批准，不自动启动B/C/C03。保留双机809/809、12/12依赖、G02-06 FAIL、4 PASS/1 PARTIAL/1 FAIL/10 NOT_RUN、22原V NOT_RUN、12 RK OPEN及全部历史证据；P01 974/974、P02 325/325 Tree重算保留。GitHub App Only，独立App认证NOT_RUN，与连接器授权及公开API独立对象读回区分。不重复依赖验证、不关闭vet、不改源码、不构建、不部署、不发布。详见[C02-P02-F01 最小修复方案](doc/classic/C02-P02-F01-minimal-fix-plan.md)。
+
+
+## 2026-12-17 C02-P02-F01-E01 独立候选验证（当前状态优先）
+维护者批准E01两行候选实施，父归档 ce2910087be5cfb95ae61cf2a682e86d4ca99cb6 / 68fcd5a8e6caa64fcbd80139f47aaa61fe58540a。E01 BLOCKED / F-BASE / REVIEW_PENDING，F01-V01~03 PASS、V04 FAIL、V05~06 NOT_RUN；两机A-F01精确候选Blob a41a9a25559172f4456eb0dc62cffc00cf3d96e9，原版A0 809/809不变。根模块默认vet测试命令双机退出0（无测试文件）；独立x测试双机退出1，原x/go.sum缺gopsutil/v3 v3.24.5模块内容摘要，根sum有该记录；不执行go get、不补写sum、不构建、不关闭vet、不启动B/C03。原G02-06 FAIL，4 PASS/1 PARTIAL/1 FAIL/10 NOT_RUN及22原V NOT_RUN、12 RK OPEN、全部历史证据保持。两机稳定host ID与历史一致、主机显示名称/标签变化，通过原清单与失败日志确认连续性；不切换机器、不扩大权限。GitHub App Only，独立App认证NOT_RUN。仅提交Markdown，不提交候选业务源码。详见[E01结果](doc/classic/C02-P02-F01-E01-result.md)。
