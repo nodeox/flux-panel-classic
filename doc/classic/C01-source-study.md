@@ -3,7 +3,7 @@
 状态：DRAFT / LIMITED_STATIC_RESEARCH；日期 2026-12-16。固定源码 Commit 761db1844d2ff6ea14cadc01a813966f9e857542 / Tree 2b7add9e002b4304f24397b34cfd570115b5d74b。所有下述原版路径均相对该 Commit：[固定源码](https://github.com/nodeox/flux-panel-classic/tree/761db1844d2ff6ea14cadc01a813966f9e857542)。不修改业务源码。
 
 ## 证据与边界
-SentinelX 经 GitHub API 读回递归 Git Tree（未截断），共 808 blobs：go-gost 510、springboot-backend 174、vite-frontend 58、android-app 43、ios-app 13、其他 10。GitHub 读取关键文件及行范围；未逐行读完 808 个文件。工作机磁盘空间不足，未完整检出、未构建、未执行测试。路径/Blob 比较不是行为等价证明。
+SentinelX 经 GitHub API 读回递归 Git Tree（未截断），共 809 blobs：go-gost 510、springboot-backend 174、vite-frontend 58、android-app 43、ios-app 13、其他 11。GitHub 读取关键文件及行范围；未逐行读完 809 个文件。工作机磁盘空间不足，未完整检出、未构建、未执行测试。路径/Blob 比较不是行为等价证明。
 
 ## 固定版本
 |组件|原版|候选|证据|
