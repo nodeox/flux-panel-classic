@@ -26,3 +26,11 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 - [C01-F01 定制差异矩阵](doc/classic/C01-F01-gost-delta.md)
 - [C01-F01 业务兼容契约](doc/classic/C01-F01-contracts.md)
 - [C01-F01 历史缺陷与退出门禁](doc/classic/C01-F01-history-gates.md)
+
+
+## 2026-12-16 C01-F02 更新（当前状态优先）
+维护者接受 F01，父归档 f07b5feec288d3fb2dfa65cf8b1ea1866f16805b / bd0ac03e86d453638d64168fdd89243ef875b60f。F02 仅补证 K01-K06、A01、历史归属与关键补丁，保留 X01-X28/R01-R07/V01-V22。状态 DRAFT / LIMITED_EXIT_CANDIDATE / REVIEW_PENDING，有限静态研究可提交维护者审查，不代表完全退出或授权C02。V01-V22 全部 NOT_RUN。原始 beta 761db1844d2ff6ea14cadc01a813966f9e857542 保持；不改变业务代码、架构、部署、发行。工作机91%、约5.4GB可用，仅远端读取，无清理。公开研究仅防御性摘要。若维护者接受有限退出，仍需单独批准 C02，并在执行前完成真实构建环境与验证门禁；否则仅定向补证未闭合项。
+
+- [F02 API/节点/SQLite](doc/classic/C01-F02-contract-closure.md)
+- [F02 目标接口与资源生命周期](doc/classic/C01-F02-lifecycle.md)
+- [F02 历史与有限退出评估](doc/classic/C01-F02-exit-review.md)
