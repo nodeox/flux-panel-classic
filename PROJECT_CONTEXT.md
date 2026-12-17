@@ -77,3 +77,7 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 
 ## 2026-12-17 C02-P01 双架构环境准备与 GitHub App Only（当前状态优先）
 维护者批准C02方案及P01限定环境准备，父归档 5001a66d845cca321eb61c31aa3d23056a2621c9 / 01e570def6322bdc09023c4b2e442c31ed9db3e4；正式采用GitHub App Only，不恢复gh持久登录、不使用个人PAT。连接器授权可用与真实独立App认证分开记录；本轮未独立验证App认证，不将公开API读取当作App认证。新AMD64工作区rw已恢复（维护者12/12验收，未重复）；两台机器现均确认rw。P01 LIMITED_PASS / REVIEW_PENDING，四归档实际SHA-256/版本4/4，隔离单依赖下载校验4/4；G02-03 PASS（仅工具链完整性），G02-02 PARTIAL（环境实证已取得，完整资格仍需后续确认），其余14 G02 NOT_RUN，22原V全NOT_RUN。C01 LIMITED_ACCEPT_STATIC_REVIEW，全部历史证据、U01-U12、RK01-RK12 OPEN、EV01-EV15、23 F04、381声明/13断言及全部PARTIAL保留；C02仅P01授权，项目构建测试、模块解析及源码/CI修改仍NOT_AUTHORIZED，C03-C09未启动。未覆盖系统Go、扩大权限、清理共享服务器、构建、部署或发布。详见[P01环境证据及状态覆盖表](doc/classic/C02-P01-environment-result.md)。归档使用已授权GitHub接口；SentinelX独立公开API核验，计算文档SHA-256/Git Blob及完整树对象，保留清单和覆盖率；工具上限采用分批/断点，不降验收。
+
+
+## 2026-12-17 C02-P02 A组原版对照（当前状态优先）
+维护者批准P02，接受P01 LIMITED_PASS，父归档 445fee67100963a5028f9303aba789ee92e776fd / 80c746343f1f3f2f9345c9dbb954638f8e8c7ef8。GitHub App Only，独立App认证NOT_RUN（不混同连接器及公开API）；两机Go1.23.4固定beta恢复、源码Blob字节809/809各自通过，根/x依赖解析、下载、verify共12/12通过；根模块244选定条目/x229，下载记录135/119，双机对应日志摘要一致。A组根模块go test在双机均因原版main.go:112/117的fmt.Println格式化检查失败；ARM64退出1，AMD64工具返回未提供退出码但落盘JSON fail及同诊断明确。按STOP门禁未运行x测试、未执行正式构建、未启动B或C03。P02 BLOCKED / F-BASE / REVIEW_PENDING，G02-01/03/04/05 PASS，G02-02 PARTIAL，G02-06 FAIL，G02-07~16 NOT_RUN；原22 V仍NOT_RUN，12 RK OPEN，全部历史编号及P01证据保留。源文件前后两机809/809 SHA-256一致，无改动或依赖升级；不自动修复、不关闭vet、不部署、不发布。后续必须独立审查原版失败处置。详见[C02-P02 原版对照结果](doc/classic/C02-P02-baseline-result.md)。
