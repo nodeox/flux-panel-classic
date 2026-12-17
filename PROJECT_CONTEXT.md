@@ -65,3 +65,11 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 维护者已正式批准 C01 LIMITED_ACCEPT_STATIC_REVIEW；决策依据 main 3b6aed98dd1634fad72e6b25b66ba455e7b65c95 / 54cbe8566de790e26000ed6b873e353b79991f5d，原始源码仍为 761db1844d2ff6ea14cadc01a813966f9e857542 / 2b7add9e002b4304f24397b34cfd570115b5d74b。此决定仅结束C01限定静态研究审查，不代表产品兼容、实现冻结、风险关闭或运行验收。接受U01-U12、RK01-RK12（全部OPEN）、EV01-EV15（父归档固定索引）；保留全部历史编号、F04的23候选、24上游测试文件381声明、13选定断言及全部PARTIAL、DESIGN_ONLY、STATIC_LIMITED、OUT_OF_SCOPE和V01-V22全部NOT_RUN。C02 NOT_AUTHORIZED（包括方案设计及实际执行），C03-C09未启动；下一步需维护者独立授权。仅追加本治理段及正式决定Markdown，其他18历史研究文档和809原始文件保持，不修改业务源码、不构建、不部署、不发布。此前DRAFT和REVIEW_PENDING文字作为历史记录保留，阶段决策以本段为准。
 
 - [C01 正式限定退出决定](doc/classic/C01-acceptance-decision.md)
+
+
+## 2026-12-16 C02 方案设计（当前权威状态）
+维护者接受C01正式决策归档 4508f6be609e158803ee806985febe7319c334cc / a23b13b263cfdd26ff247da214739fecca8a3cf4，独立批准C02 Go1.27.5工具链升级实施方案设计。C01保持LIMITED_ACCEPT_STATIC_REVIEW；C02 DRAFT / IMPLEMENTATION_PLAN / REVIEW_PENDING / EXECUTION_NOT_AUTHORIZED，C03-C09未启动。原始beta 761db1844d2ff6ea14cadc01a813966f9e857542 / 2b7add9e002b4304f24397b34cfd570115b5d74b 固定；全部历史证据、U01-U12、RK01-RK12 OPEN、EV01-EV15、F04 23候选、381声明/13断言、全部PARTIAL及V01-V22全NOT_RUN保留。C02只设计原版Go1.23.4对照及Go1.27.5单变量试验、双模块与本地replace、依赖完整性、双架构验证和失败/回退门禁，不提前升GOST/core/x或其他依赖。新AMD64工作区已接替旧机器；独立ARM64候选在线，两端Go PATH未发现，环境未获执行资格。只读环境/官方发行元数据核验，未安装、下载工具链归档、修改权限、构建、测试、部署、发布或修改业务源码；GitHub CLI未登录，使用公开API远端核验及GitHub连接工具归档。仅新增3份方案Markdown并追加本治理。实际执行必须另获明确授权。
+
+- [C02 实施方案](doc/classic/C02-toolchain-plan.md)
+- [C02 环境与工具链证据](doc/classic/C02-environment-evidence.md)
+- [C02 验收及回退门禁](doc/classic/C02-validation-gates.md)
