@@ -34,3 +34,11 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 - [F02 API/节点/SQLite](doc/classic/C01-F02-contract-closure.md)
 - [F02 目标接口与资源生命周期](doc/classic/C01-F02-lifecycle.md)
 - [F02 历史与有限退出评估](doc/classic/C01-F02-exit-review.md)
+
+
+## 2026-12-16 C01-F03 更新（当前决策优先）
+维护者要求保留F02现状，暂不退出C01；F02父归档 351a51f87d0209e8e589a0309d949174e3f638a6 / a9d6264edf1aa2db1c98c3dfff9e4c7a3f44ced8。F03仅定向静态补证，不重做X01-X28/R01-R07。C01仍DRAFT，F02 LIMITED_EXIT_CANDIDATE历史保留但未接受退出；F03 LIMITED_STATIC_SUPPLEMENT / REVIEW_PENDING。原始beta 761db1844d2ff6ea14cadc01a813966f9e857542 不变。V01-V22全部NOT_RUN，C02 NOT_AUTHORIZED。不修改业务源码、不清理服务器、不构建、不部署、不发布。工作机86%、约8.1GB可用，采用远端只读研究。新增前端调用/实体字段对照、381个上游测试声明与13个选定断言范围、两个历史补丁补证；未证明全量语义等价。公开文档仅防御性摘要，不公开可利用缺陷细节。待维护者审查，不自动退出或启动下一阶段。
+
+- [F03 跨端与持久化静态补证](doc/classic/C01-F03-cross-layer.md)
+- [F03 上游测试与生命周期契约](doc/classic/C01-F03-upstream-tests.md)
+- [F03 历史补丁与开放项](doc/classic/C01-F03-open-items.md)
