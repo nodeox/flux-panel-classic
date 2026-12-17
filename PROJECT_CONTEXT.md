@@ -59,3 +59,9 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 - [C01 综合风险与验收矩阵](doc/classic/C01-review-risk-matrix.md)
 - [C01 综合证据索引](doc/classic/C01-review-evidence-index.md)
 - [C01 阶段退出审查](doc/classic/C01-review-exit-report.md)
+
+
+## 2026-12-16 C01 正式限定退出决定（当前权威状态）
+维护者已正式批准 C01 LIMITED_ACCEPT_STATIC_REVIEW；决策依据 main 3b6aed98dd1634fad72e6b25b66ba455e7b65c95 / 54cbe8566de790e26000ed6b873e353b79991f5d，原始源码仍为 761db1844d2ff6ea14cadc01a813966f9e857542 / 2b7add9e002b4304f24397b34cfd570115b5d74b。此决定仅结束C01限定静态研究审查，不代表产品兼容、实现冻结、风险关闭或运行验收。接受U01-U12、RK01-RK12（全部OPEN）、EV01-EV15（父归档固定索引）；保留全部历史编号、F04的23候选、24上游测试文件381声明、13选定断言及全部PARTIAL、DESIGN_ONLY、STATIC_LIMITED、OUT_OF_SCOPE和V01-V22全部NOT_RUN。C02 NOT_AUTHORIZED（包括方案设计及实际执行），C03-C09未启动；下一步需维护者独立授权。仅追加本治理段及正式决定Markdown，其他18历史研究文档和809原始文件保持，不修改业务源码、不构建、不部署、不发布。此前DRAFT和REVIEW_PENDING文字作为历史记录保留，阶段决策以本段为准。
+
+- [C01 正式限定退出决定](doc/classic/C01-acceptance-decision.md)
