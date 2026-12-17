@@ -50,3 +50,12 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 - [F04 接口、计量与资源归属](doc/classic/C01-F04-engine-contract.md)
 - [F04 DTO/ORM 类型契约](doc/classic/C01-F04-type-contract.md)
 - [F04 历史追踪与开放项](doc/classic/C01-F04-trace-review.md)
+
+
+## 2026-12-16 C01 综合审查（当前状态优先）
+维护者接受F04限定研究成果，父归档 fca07d74f5827db77195746cabea36466c475455 / bae77e7305dfa0a4c53b7004560445912c20e93a。本轮仅综合已有研究文档，不新增业务源码研究。状态 C01 DRAFT / CONSOLIDATED_STATIC_REVIEW / REVIEW_PENDING；有限退出仅建议，未批准，C02 NOT_AUTHORIZED。原始beta 761db1844d2ff6ea14cadc01a813966f9e857542 / 2b7add9e002b4304f24397b34cfd570115b5d74b 为唯一源码基线。保留X01-X28、R01-R07、K01-K06、A01、L01-L08、S01-S06、B01-B05、E01-E02、F03全部标签、23项F04候选、381声明、13断言、V01-V22全NOT_RUN。新增12条统一约束U、12项风险RK、15个历史证据索引EV及完整V门禁追踪；均为研究整理，不冻结实施方案。原始809文件、全部14历史研究Markdown不变，仅更新治理及新增4文档；不清盘、不构建、不部署、不发布、不修改业务代码、不启动C02。工作机78%、13GB可用，不代表具备执行资格。等待维护者对有限退出和下一阶段分别授权。
+
+- [C01 综合统一约束](doc/classic/C01-review-constraints.md)
+- [C01 综合风险与验收矩阵](doc/classic/C01-review-risk-matrix.md)
+- [C01 综合证据索引](doc/classic/C01-review-evidence-index.md)
+- [C01 阶段退出审查](doc/classic/C01-review-exit-report.md)
