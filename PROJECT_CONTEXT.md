@@ -42,3 +42,11 @@ C00 完成；C01 静态研究进行中；C02 Go 工具链；C03 GOST 三方适�
 - [F03 跨端与持久化静态补证](doc/classic/C01-F03-cross-layer.md)
 - [F03 上游测试与生命周期契约](doc/classic/C01-F03-upstream-tests.md)
 - [F03 历史补丁与开放项](doc/classic/C01-F03-open-items.md)
+
+
+## 2026-12-16 C01-F04 更新（当前状态优先）
+维护者接受F03限定成果，父归档 bef46984cee65ce2bb735cd09651d01a542c7814 / ba6cc124b269eec92f0e6d593be2c40046c1d9bd。F04最终定向静态补证，状态 DRAFT / FINAL_TARGETED_STATIC_SUPPLEMENT / REVIEW_PENDING；不自动退出C01，C02 NOT_AUTHORIZED。保留原始beta 761db1844d2ff6ea14cadc01a813966f9e857542、全部历史编号、381测试声明、13断言证据、V01-V22全NOT_RUN。新增目标接口调用锚点、统计初始化差异、类型与查询投影、资源归属及历史祖先链证据；无构建、部署、发布、清盘或业务源码修改。工作机78%、约13GB可用，仍远端只读研究。只归档防御性兼容设计，不披露可利用缺陷细节。静态研究未替代运行验证，等待维护者决定后续阶段。
+
+- [F04 接口、计量与资源归属](doc/classic/C01-F04-engine-contract.md)
+- [F04 DTO/ORM 类型契约](doc/classic/C01-F04-type-contract.md)
+- [F04 历史追踪与开放项](doc/classic/C01-F04-trace-review.md)
